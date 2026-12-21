@@ -60,7 +60,7 @@ router.put('/:id', async (req, res) => {
     const session = await StudySession.findOneAndUpdate(
       { _id: req.params.id, user: req.userId },
       updates,
-      { new: true, runValidators: true }
+      { returnDocument: 'after', runValidators: true }
     );
     if (!session) return res.status(404).json({ message: 'Session not found' });
     res.json(session);
