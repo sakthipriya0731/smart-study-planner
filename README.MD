@@ -70,7 +70,20 @@ POST /api/auth/login
 Body: { "email": "user@example.com", "password": "yourpassword" }
 
 ## Screenshots
-(Add 4 to 6 screenshots here: Login, Register, Dashboard, Add Session, Progress summary)
+### Login
+![Login](screenshots/login.png)
+
+### Register
+![Register](screenshots/register.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add Session
+![Add Session](screenshots/add-session.png)
+
+### Protected API (JWT required)
+![Protected API](screenshots/postman.png)
 
 ## AI Usage
 AI tools were used for code generation, debugging and writing the README.
